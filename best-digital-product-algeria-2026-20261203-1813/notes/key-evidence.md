@@ -1,0 +1,18 @@
+# Key evidence - read 2026-12-03
+- Grand View Research (verified live): creator economy $252.3B 2025, $310.4B 2026, $1,345.5B 2033, CAGR 23.3% https://www.grandviewresearch.com/industry-analysis/creator-economy-market-report
+- TBRC via search (index): $255.66B 2025 to $323.48B 2026, $820.83B 2030 https://www.thebusinessresearchcompany.com/report/creator-economy-market-report
+- Mordor digital goods (index): $124.32B 2025, $157.39B 2026, $511.43B 2031, 26.6% CAGR https://www.mordorlabs.com/industry-reports/digital-goods-market
+- Etsy eligible countries (verified live): Algeria NOT listed; Morocco, Egypt* listed https://help.etsy.com/hc/en-us/articles/115015710408-Countries-Eligible-for-Etsy-Payments?segment=selling
+- Lemon Squeezy (verified live): no new signups, shutdown 31 Mar 2027 https://docs.lemonsqueezy.com/migration
+- Gumroad Algeria (index): GetPaidAtlas/FlowClique - bank payout in DZD, SWIFT/BIC bank (not CCP), $10 min; fees 10%+$0.50 direct +2.9%+$0.30 processing, 30% Discover https://getpaidatlas.com/country/algeria https://www.flowclique.com/2026/09/get-paid-from-algeria-gumroad-vs-payhip.html https://finzil.com/providers/gumroad
+- PayPal Algeria send-only, Wise cannot hold (index, Grey) https://grey.co/blog/how-algerian-freelancers-get-paid-without-paypal
+- Etsy fees (index): $0.20 listing 4mo, 6.5% transaction, ~3%+$0.25 US processing, Offsite 12-15%
+- Payhip (index): Free 5%, Plus $29 2%, Pro $99 0%, plus own Stripe/PayPal https://vonza.net/blog/payhip-fees
+- Stan (index/official blog): $29 / $99 mo, 0% platform, own Stripe/PayPal https://stan.store/blog/stan-store-pricing/
+- Chargily (index/official pricing): Starter free 300 tx / 300k DZD, Comfort 1.5% min15 max1500 DZD, CIB/Edahabia https://chargily.com/dz/business/pay/pricing?lang=en
+- Algeria COD (index): 85-95% COD, RTS/returns 20-35%, Instagram/Facebook sellers manual https://algeriatech.news/algeria-informal-social-seller-payment-formalization-chargily-2026/?utmsource=linkedin&utmmedium=social&utmcampaign=algmag-auto&utmcontent=algeria-informal-social-seller-payment-formalization-chargily-2026
+- Thomas Frank (index): $100k in launch month, $1,000,508 in 2022 (Ultimate Brain $760k), Ultimate Brain $129, InsightRaider est 15,093 sales ~$1.9M, median Notion template ~$520 lifetime https://insightraider.com/en/answers/how-much-can-you-make-selling-notion-templates-on-gumroad
+- Easlo (index): $239k 2022, Second Brain $130, >$100k alone, >$500k total, started free templates https://howtomakemoney.io/cases/easlo-jason-chin-notion-templates-239k/
+- Creator burnout (index): Billion Dollar Boy July 2025 1,000 creators 52% burnout, 37% considered quitting; Creators4MH 62% https://perform.digital/blogs/creator-burnout-economy/
+- Arabic underserved (index, weak source - flag as directional): BizTechScout says Arabic Notion/Canva severely underserved; QalebStudio: Arabic content ~2% global despite 422M speakers https://biztechscout.com/en/business-ideas/sell-digital-products-online-2026
+- AI prompts (index, self-reported small): $17 real-estate pack 43 copies in $2,147 month bundle experiment; generic prompts did not sell vs niche https://private-labs.com/how-i-made-2000-in-30-days-selling-ai-generated-digital-products-on-gumroad/ https://toolaipilot.com/blog/i-made-2890-in-60-days-selling-ai-prompts-on-promptbase-and-gumroad-the-complete-process-nobody-talks-about

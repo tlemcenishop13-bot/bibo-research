@@ -1,0 +1,18 @@
+# Key facts collected 2026-12-07 (index + official pages opened)
+- YPP Algeria YES on expanded list (Google support 13429240)
+- Current full YPP: 1000 subs + 4000 hrs/12mo OR 10M Shorts/90d; early tier 500+3 uploads+3000hrs OR 3M Shorts
+- CRITICAL: From 1 Feb 2027 new applicants: 8000 hrs/365d OR 20M Shorts/90d, 1000 subs unchanged (Google support 12843009, verified live open). Existing partners unaffected. Also from Feb 2027 Shorts Creator Pool requires maintaining 10M qualified Shorts views/90d each month to earn Shorts revenue at all.
+- AdSense Algeria: Check Yes, EFT No, Wire Yes, Hyperwallet No (both AdSense & YouTube) - Google 9258902 verified live
+- Bank must be in same country as payment address (SWIFT rejected otherwise)
+- Thresholds by reporting currency: EUR €70 payment / €10 method / $10-equiv address verification; USD $100/$10. Algerian creators report EUR accounts.
+- Cycle: finalized 7-12th, threshold by 20th, issued 21-26th, wire up to 15 business days, check 2-4 weeks
+- Western Union: legacy page still lists Algeria EUR 3000 but Google says WU no longer selectable (2020 announcement, YouTube payment process page). Algerian creators say discontinued ~2021. Treat as NOT available for new creators.
+- BADR anecdotes: ~€13-14 flat per incoming transfer, ~€20 to open, 5000 DZD annual funding; BEA/BADR/BNA foreign-currency accounts mentioned. Anecdotal Facebook, not official tariffs - FLAG.
+- Official vs parallel EUR: ~151 DZD bank vs ~275 DZD square Oct 2026 (getsahla) - gap >80%, selling on parallel is illegal offence.
+- RPM estimates: Algeria audience long-form RPM $0.17-0.80 across sources (cliptude AIR-based $0.17-0.26, videodubbing $0.40-0.80, SMM $0.20-1.00 for EG/MA/DZ/IQ/JO group); Saudi $2-3.50, UAE $2.50-4. Finance/MMO global CPM $12-50 but scaled down drastically by MENA audience geography.
+- Shorts RPM global $0.07-0.20 (AIR 274 channels), US $0.33, emerging markets $0.008-0.05 - Arabic/North-African audience expect bottom end.
+- Shorts mechanism: pool, music cut, allocate by engaged views per country, creator keeps 45%. Long-form 55%.
+- Inauthentic content: renamed 15 Jul 2025 from repetitious; AI use eligible, mass-produced/generic/repetitive not; 2026 split adds AI personas advising on finance/health/law/politics as risk category - relevant to MMO niche.
+- Memberships/Super Thanks: Algeria listed.
+- Digital products: Lemon Squeezy bank payout to Algeria listed BUT new signups closed 16 Nov 2026, stops processing 31 Mar 2027 (getpaidatlas). Paddle/Polar/Gumroad/Whop list Algeria; Gumroad payout in practice via PayPal where Stripe unavailable - problematic. Stripe not available Algeria.
+- Tools: CapCut free / Pro $19.99/mo; ElevenLabs Starter $6/mo ~30min commercial licence, Creator $22 ~121min; Pexels/Pixabay free.

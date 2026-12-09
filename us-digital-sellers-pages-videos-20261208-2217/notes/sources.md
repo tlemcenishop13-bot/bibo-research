@@ -1,0 +1,21 @@
+# Sources read 2026-12-08 via index (browser_search)
+- Rachel Pedersen $10K reel: https://rachelpedersen.com/how-i-made-10k-from-one-instagram-reel-my-exact-strategy-step-by-step/ — hook "I grew 90,000+ followers in 6 months", comment GROW, ManyChat, 5 emails, $98 offer
+- DWA / Rachell Jova: https://digital-wealth-academy.systeme.io/ and https://ippei.com/digital-wealth-academy-community/ — $497, started June 3 2023, claims $100k in 2 months, 7 figures in 6 months (self-reported)
+- Shruti Pangtey Digital Empires: https://podscan.fm/podcasts/digital-empires/episodes/making-200000-from-a-faceless-instagram-account-case-study — Digital PLR Hub 40k followers, $200k in 18mo, launched Feb-Mar 2024; tools Stan/Canva/Thrivecart https://castbox.fm/channel/id4094776 ; Faceless Kit $27 was $197, upsell reels vault https://digitalsales.samcart.com/products/faceless-marketing-kit
+- Maria Wendt: https://joshmasters.com/how-she-quit-high-ticket-and-grew-to-650k-mth/ — 847 followers first product, $1,421 first week, $27 front, $17 bump, upsells $47-197, AOV ~$90-100, 2,500 sales/mo claimed; own page https://mariawendt.samcart.com/products/leveraged-income-with-instagram
+- Justin Welsh: https://bysolopreneurs.com/justin-welsh-founder-story/ — $50 LinkedIn Playbook Apr 2020 Gumroad $10,482 first month, LinkedIn OS $99-150, Creator MBA $499/$249, $1.6M launch week Jan 2024 self-reported
+- Caroline @herjourneyrising: https://www.instagram.com/p/DWWWNhjCBed/ — 150k, claims $100,812 in 6mo Jan-Jul 2024 Stan dashboard, comment SIMPLY / SELL
+- Ana Faceless Route: http://substack.com/@facelessroute/note/p-218188772?r=8wb4xs — claims $261,100 in 4 months from 0, $18/hr job, resell-rights first product
+- @thelanagram via FB: first sale $91 at 85 followers after switching faceless Oct, previous face account $0
+- @botheredbyher HER: https://www.instagram.com/p/DghchY6nMXA/ — 1 to 112k faceless, 72.9M views, HERCODE $19.99 comment BLUEPRINT, Beacons $1,125 sales shown
+- Dylan Jahraus: https://www.nichepursuits.com/how-dylan-jahrus-grew-her-etsy-business-to-1-5-million/ — $10k/mo months 2-4, $1.5M in 5y
+- Baddie in Business Isabella Kotsias: https://www.sidehustleintel.org/ideas/faceless-social-growth-digital-product-funnel/ — claims multiple faceless accounts 15M combined, low-ticket $9-29 Instastore; note she publicly says does NOT sell courses on main channel
+- Faceless Reels Guide (PLR, Beacons PDF): https://cdn.beacons.ai/user_content/0PeE17r5VJeUt3CfJOXDusWVpk73/store_files/374f9dad-f8e4-4634-a0dc-45c051bfbcd6__84fc73ac-7b68-4639-84c7-3a092f0b4d40.pdf?t=1731119018563 — B-roll list, double hook, trending audio <5-10k
+- 100 DFY Reels guide: reels 4-7 sec, post 2-3x/day, audio under 5k/2k, batch 1-2 days/week
+- CapCut workflow: https://myfacelessreels.com/blog/faceless-reels-in-capcut and https://faceless.directory/blog/capcut-faceless-video-editing — 9:16, auto captions, 3-5 words/line, cuts 3-5s / 1.5-2.5s, music 10-15%
+- ManyChat pricing/flow: https://www.hackceleration.com/labs/use-case/instagram-lead-generation-tools — free 25 contacts, $14-17/mo Essential, comment-to-DM steps; https://autogram.dev/blog/instagram-comment-to-dm-automation-2026 — Meta limit 1 private reply per comment within 7 days, 750/hr
+- Stan/Beacons/Gumroad pricing Dec 2026: https://www.designwithfocus.com/blog/best-creator-storefront-tools-for-ecommerce-brands/ — Stan $29/$99 0%, Beacons free 9% / Plus $30 0%, Gumroad 10%+$0.50
+- FTC / MRR risk: https://hustlemarketers.com/faceless-digital-marketing/ — 10/15 pages income claims, none typical results, FTC guaranteed income warning; https://rushilo.com/blog/is-digital-products-course-worth-it-or-scam
+- Bio/pinned template: https://www.soulreno.com/blog/how-to-build-an-instagram-storefront-that-sells-24-7-by-adeline-atlas and https://tchelete.com/how-to-sell-digital-products-on-instagram/ — pin: about / product / proof; highlights Start Here, Product, Proof, Q&A
+- Arlan Hamilton: https://www.instagram.com/reel/DdrXG1dNRGf/ — $1M Stan in 16mo, first product YouTube course $99-297
+All income figures are seller self-reported unless noted; not independently verified.
